@@ -1,3 +1,12 @@
 /venv
+/out
 *.bvh
 *.glb
+*.fbx
+*_motion.npz
+*_preview.mp4
+*_compare.mp4
+__pycache__/
+/models
+*_raw.npz
+/testdata
